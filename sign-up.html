@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>注册页面</title>
+    <style type="text/css">
+      input {
+        width: 100px;
+        height: 25px;
+      }
+
+      body {
+        text-align: center;
+      }
+
+      fieldset {
+        width: 400px;
+        height: 180px;
+      }
+      fieldset {
+        width: 400px;
+        height: 200px;
+        border: 1px double #0033ff;
+        text-align: center;
+				margin: 0 auto;
+        background-color: rgb(255, 255, 255,0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <h3>注册新用户</h3>
+        用户名:<input type="text" name="username" size="10" /><br>
+        密 码：<input type="password" name="password" size="10" /><br /><br>
+        <input type="reset" name="reset" value="重置" />
+        <input type="button" name="button" value="注册" onclick="javascript:alert('注册新用户');" />
+      </fieldset>
+    </form>
+  </body>
+</html>

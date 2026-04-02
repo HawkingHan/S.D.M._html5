@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>斯迪姆游戏商城</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+
+<style>
+    body {
+        background-image: url('img/background.png'); /* 设置背景图像 */
+        background-repeat: no-repeat; /* 设置背景图像不重复 */
+        background-attachment: fixed; /* 设置背景图像固定，不随滚动条滚动 */
+        background-size: cover; /* 设置背景图像覆盖整个区域 */
+        background-position: center; /* 设置背景图像居中显示 */
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-nav">
+        <ul class="right">
+            <li id="gwc"><a href="cart.html" target="iframe">购物车</a></li>
+            <li><a href="store.html" target="iframe">首页</a></li>
+            <li><a href="#">库存</a></li>
+            <li><a href="#">收藏</a></li>
+            <li><a href="sign-in.html" target="iframe">登录</a></li>
+            <li><a href="sign-up.html" target="iframe">注册</a></li>
+            <li><a href="img/QR.png" target="iframe">反馈</a></li>
+        </ul>
+    </div>
+    <div class="middle-bar">
+        <h1>斯迪姆游戏商城</h1>
+    </div>
+    <div class="bottom-container">
+        <div class="left-sidebar">
+            <div class="div-window">
+                <div id="上半部分">
+                    <nav class="game-navigation">
+                        <div class="center-container">
+                            <input type="text" placeholder="搜索游戏">
+                        </div>
+                        <h2><pre> 游戏类别：</pre></h2>
+                        <ul>
+                          <li><a href="store.html#categories1" target="iframe">策略</a></li>
+                          <li><a href="store.html#categories2" target="iframe">模拟</a></li>
+                          <li><a href="store.html#categories1" target="iframe">生存</a></li>
+                          <li><a href="store.html#categories2" target="iframe">休闲</a></li>
+                          <li><a href="store.html#categories1" target="iframe">合作</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div id="广告区">
+                    <div class="slider">
+                        <div class="slides">
+                            <img src="img/ad1.jpeg" class="slide" alt="公告">
+                            <img id="myImage" src="img/ad2.jpg" class="slide" alt="贪玩蓝月">
+                            <script>
+                                var image = document.getElementById('myImage'); // 获取图片元素
+                                image.addEventListener('click', function() { // 为图片添加点击事件监听器
+                                    window.open('GTLgreen.html', '_blank'); // 在新标签页中跳转
+                                });
+                            </script>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <div class="right-content">
+            <iframe src="store.html" name="iframe"></iframe>
+        </div>
+    </div>
+    <div class="bottom-bar">
+        <pre>版权所有  韩靖轩2022522006  ©  2024/11/11    <a href="https://beian.mps.gov.cn/#/" target="_blank">京ICP备2022522006号</a></pre>
+    </div>
+</div>
+
+</body>
+</html>

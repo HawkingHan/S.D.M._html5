@@ -1,0 +1,357 @@
+
+/*链接未访问*/
+a:link{color:#ffffff; text-decration-line:none;}
+/*链接已访问*/
+a:visited{color:#ffffff; text-decration:none}
+/*链接鼠标悬停*/
+a:hover{color:rgb(103, 255, 247); text-decration:underline;}
+/*链接鼠标选中*/
+a:active{color:blue; text-decration:underline;}
+
+/*鼠标在图片上时图片放大*/
+img:hover {
+    transform: scale(1.2, 1.2);
+  }
+
+
+/*艺术字标题*/
+h1 {
+  font-family: 'Arial', sans-serif; /* 设置字体 */
+  font-size: 3em; /* 设置字体大小 */
+  color: #333; /* 设置文字颜色 */
+  text-align: center; /* 文字居中 */
+  /*text-shadow: 2px 2px 4px #02fe28; /* 设置文字阴影 */
+  background: -webkit-linear-gradient(45deg, #7173ca 10%, #9adcf6 50%, #f598ff 90%); /* 渐变背景 */
+  -webkit-background-clip: text; /* 背景剪切为文字 */
+  -webkit-text-fill-color: transparent; /* 使文字颜色透明，以显示背景渐变 */
+  margin: 50px 0; /* 设置上下边距 */
+  position: relative; /* 相对定位 */
+}
+
+h1::after {
+  content: attr(data-shadow-text); /* 使用伪元素显示阴影文本 */
+  position: absolute;
+  top: 0;
+  left: 0;
+  text-shadow: none;
+  color: #fff;
+  opacity: 0.7; /* 设置透明度 */
+  z-index: -1; /* 使伪元素在文字下方 */
+}
+
+
+
+/*iframe样式设置*/
+  iframe {
+    /*position: absolute; /* 绝对定位，以便填充整个div */
+    top: 0;
+    left: 0;
+    width: 100%; /* iframe宽度设置为100% */
+    height: 100%; /* iframe高度设置为100% */
+    /*border: none; /* 移除iframe的边框 */
+  }
+
+  .iframe body, .iframe html {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+
+/* 顶部导航栏 */
+.right {
+  list-style-type: none; /* 移除默认的列表符号 */
+  margin: 0;
+  padding: 0;
+  display: flex; /* 使用 Flexbox 布局 */
+  justify-content: center; /* 水平居中对齐 */
+  align-items: center; /* 垂直居中对齐 */
+  height: 20px; /* 设置高度 */
+}
+
+.right li {
+  display: inline-block; /* 水平排列列表项 */
+  text-align: center; /* 文字居中对齐 */
+  margin: 0 5px 0 0;
+  line-height: 30px;
+  width: 80px;
+  background-color: #000000;
+}
+
+.right a {
+  text-decoration: none; /* 移除链接下划线 */
+  color: inherit; /* 继承父元素的颜色 */
+}
+
+#gwc {
+  width: 120px;
+  background-color: #a27c00;
+}
+
+
+
+/*链接样式*/
+  a {
+    text-decoration: none;
+  }
+
+  ul.custom-list {
+    list-style-type: none; /* 移除默认的列表标记 */
+    padding-left: 0; /* 移除默认的内边距 */
+  }
+
+  ul.custom-list li::before {
+    content: '•'; /* 设置自定义的列表标记 */
+    color: white; /* 设置标记的颜色为白色 */
+    padding-right: 10px; /* 在标记和文本之间添加一些间距 */
+    font-size: 1.5em; /* 调整标记的大小 */
+  }
+
+
+
+
+
+/*div部分*/
+
+    /* 整个页面的容器 */
+    .container {
+      display: grid;
+      grid-template-rows: 50px 70px 1fr 50px; /* 顶部导航栏50px，中间窗格100px，剩余部分填充，底部窗格50px */
+      height: 100vh; /* 容器高度与视口一致 */
+  }
+  
+
+
+  /* 顶部导航栏 */
+  .top-nav {
+      background-color: #333; /* 背景颜色，可以自定义 */
+      color: white; /* 文字颜色 */
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+  }
+
+  /* 中间窗格 */
+  .middle-bar {
+      background-color: #555; /* 背景颜色，可以自定义 */
+      color: white; /* 文字颜色 */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  /* 主题部分，分为左右两部分 */
+  .bottom-container {
+      display: grid;
+      grid-template-columns: 200px 1fr; /* 左侧200px，右侧自适应 */
+  }
+
+  /* 左侧部分 */
+  .left-sidebar {
+      background-color: #ddd; /* 背景颜色，可以自定义 */
+  }
+
+  /* 右侧部分 */
+  .right-content {
+      background-color: hsl(0, 0%, 95%, 25%); /* 背景颜色，可以自定义 */
+  }
+
+  /* 底部窗格 */
+  .bottom-bar {
+      background-color: #777; /* 背景颜色，可以自定义 */
+      color: white; /* 文字颜色 */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+
+
+
+
+
+/*左侧导航栏*/
+
+.div-window {
+  display: flex;
+  flex-direction: column; /* 设置flex方向为列 */
+  height: 400px; /* 设置窗格的高度 */
+}
+
+.div-window > div {
+  flex: 1; /* 每个子div平分剩余空间 */
+}
+
+
+/* 导航栏基本样式 */
+.game-navigation {
+  background-color: #333; /* 导航栏背景颜色 */
+  color: white; /* 文字颜色 */
+  /* padding: 10px; 内边距 */
+  width: 100%; /* 导航栏宽度 */
+}
+
+/* 导航栏标题样式 */
+.game-navigation h2 {
+  margin: 0 0 10px 0; /* 标题的外边距 */
+  padding: 0; /* 标题的内边距 */
+  color: #fff; /* 标题文字颜色 */
+}
+
+/* 导航栏项样式 */
+.game-navigation ul {
+  list-style-type: none; /* 去除列表项前的默认符号 */
+  margin: 0; /* 去除外边距 */
+  padding: 0; /* 去除内边距 */
+  height: calc(100% - 250px); /* 减去底部元素的高度 */
+}
+
+/* 导航链接样式 */
+.game-navigation a {
+  display: block; /* 链接显示为块级元素 */
+  padding: 8px 15px; /* 链接的内边距 */
+  color: white; /* 链接文字颜色 */
+  text-decoration: none; /* 去除下划线 */
+}
+
+/* 鼠标悬停时的链接样式 */
+.game-navigation a:hover {
+  background-color: #555; /* 鼠标悬停时的背景颜色 */
+}
+
+
+/* 搜索框 */
+.center-container {
+  text-align: center; /* 水平居中 */
+  padding: 10px; /* 10px 的内边框 */
+}
+
+.center-container input {
+  display: inline-block; /* 确保输入框作为一个块级元素处理 */
+  background-color: black; /* 背景颜色设置为黑色 */
+  color: white; /* 白色文字 */
+}
+
+
+/*广告区*/
+.slider {
+  position: relative;
+  width: 100%; /* 或者设置为图片的宽度 */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column-reverse; /* 使内容从底部开始堆叠 */
+}
+
+.slides {
+  display: flex;
+  flex-direction: column; /* 垂直堆叠图片 */
+  width: 100%; /* 宽度设置为100% */
+  height: 250px; /* 高度也设置为100% */
+}
+
+.slide {
+  width: 100%; /* 宽度设置为100% */
+  opacity: 0;
+  position: absolute;
+  bottom: 0; /* 定位到底部 */
+  height: auto;
+  transition: opacity 0.5s ease-in-out; /* 平滑过渡效果 */
+}
+
+/* 默认显示第一张图片 */
+.slide:first-child {
+  opacity: 1;
+}
+
+/* 每3秒切换一次图片显示 */
+@keyframes fadeSlide {
+  0% {
+    opacity: 1;
+  }
+  49.999% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* 应用动画到第二张图片 */
+.slide:nth-child(2) {
+  animation: fadeSlide 6s infinite;
+}
+
+/* 应用动画到第三张图片，如果有的话 */
+.slide:nth-child(3) {
+  animation: fadeSlide 6s infinite;
+  animation-delay: -6s; /* 延迟6秒开始 */
+}
+
+
+
+/*购物车*/
+body {
+  font-family: Arial, sans-serif;
+}
+
+.shopping-cart {
+  width: 300px;
+  margin: 50px auto;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.shopping-cart h2 {
+  text-align: center;
+}
+
+#cart-items {
+  list-style: none;
+  padding: 0;
+}
+
+#cart-items li {
+  margin: 10px 0;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+#clear-cart {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+/*表单*/
+table.store {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+.store td{
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+.img-img {
+  max-width: 200px;
+  max-height: 200px;
+  width: auto;
+  height: auto;
+  display: block;
+}
+.img-link {
+  text-decoration: none;
+  color: #000;
+  display: inline-block;
+}

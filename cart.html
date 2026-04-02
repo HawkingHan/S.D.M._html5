@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        function removeItem(itemId) {
+            var item = document.getElementById(itemId);
+            item.remove();
+        }
+    </script>
+<!--div
+    ├── .item-item
+    │   ├── .item-form
+    │   │   ├── .p-checkbox
+    │   │   ├── .p-goods
+    │   │   │   ├── .goods-item
+    │   │   │   └── .p-img
+    │   │   ├── .p-name
+    │   │   ├── .p-msg
+    │   │   └── .cell
+    │   └── .item-form:after
+    └── .item-form
+        └── .item-form:after 
+        -->
+    <style>
+        #purchaseButton {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        div {
+            text-align: center;
+        }
+
+        /* 商品项 */
+        .item-item {
+            text-align: center;
+            width: 100%;
+            position: relative;
+            border-top: 1px solid #300202;
+            line-height: 30px;
+            background: #00000081;
+            padding: 0 0 1px 30%;
+            clear: both;
+        }
+
+        .item-form .p-checkbox {
+            /* z-index: 3; */
+            width: 30px;
+            height: 100%; /* 确保高度占满父元素 */
+            margin-left: -50px;
+            /* position: absolute; */
+            /* left: 20%; */
+            top: 0;
+            display: flex;
+            align-items: center; /* 垂直居中 */
+            /* justify-content: center; 水平居中（如果需要） */
+        }
+
+        .item-form .p-goods {
+            width: 300px
+        }
+
+        .item-form .p-goods .goods-item {
+            display: block;
+            width: 300px;
+            height: 100%;
+        }
+
+        .item-form .p-goods .p-img {
+            top: 5px;
+            position: relative;
+            float: left;
+            width: 80px;
+            height: 100%;
+            margin-right: 10px;
+            text-align: center;
+            overflow: visible;
+            display: flex;
+            align-items: center; /* 垂直居中 */
+        }
+
+        .item-form .goods-item .p-name {
+            height: 100%;
+            display: flex;
+            align-items: center; /* 垂直居中 */
+            justify-content: center;
+        }
+
+        .item-form .p-msg {
+            text-align: center;
+            height: 100%;
+        }
+
+        .item-form .p-ops {
+            /* float: left; */
+            width: 80px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column; /* 子元素垂直排列 */
+        }
+
+        .p-ops button {
+            display: block;
+            width: 100%; /* 可选，使按钮宽度占满父元素 */
+        }
+
+        .item-form .cell {
+            float: left;
+            /* padding: 15px; */
+            height: 100%;
+        }
+
+        .item-form {
+            display: inline-block;
+            display: block;
+            height: 150px;
+        }
+
+        .item-form:after {
+            content: ".";
+            display: block;
+            height: 0;
+            clear: both;
+            visibility: hidden
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物网页</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <body>
+        <a href="img/VXpay.jpg" target="iframe"><button id="purchaseButton" onclick="purchaseItems()">购买</button></a>
+    <div>
+        <!-- 主要内容区域 -->
+        <h2>我的购物车</h2>
+        <!-- 商品列表 -->
+        <div>
+            <div class="item-item" id="item1">
+                <div class="item-form">
+                    <div class="cell p-checkbox">
+                        <input type="checkbox">
+                    </div>
+                    <div class="cell p-goods">
+                        
+                        <div class="goods-item">
+                            <div class="p-img ">
+                                <a href="game-info.html" target="iframe" rel="noreferrer" title="查看详情"><img src="img/game_ksp.png" alt="产品1" width="80" height="120"></a>
+                            </div>
+                            <div class="p-msg">
+                                <div class="p-name"><a href="game-info.html" target="iframe" rel="noreferrer" title="查看详情">坎巴拉太空计划(同捆包)<br>176¥(-10%)</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cell p-ops">
+                        <button onclick="removeItem('item1')">删除</button><br>
+                        <button onclick="removeItem('item1')">移入收藏</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-item " id="item2">
+                <div class="item-form">
+                    <div class="cell p-checkbox">
+                        <input type="checkbox">
+                    </div>
+                    <div class="cell p-goods">
+                        <div class="goods-item">
+                            <div class="p-img">
+                                <a href="game-info.html" target="iframe" rel="noreferrer" title="查看详情"><img src="img/game_takes2.png" alt="产品2" width="80" height="120"></a>
+                            </div>
+                            <div class="p-msg">
+                                <div class="p-name"><a href="game-info.html" target="iframe" rel="noreferrer" title="查看详情">双人成行<br>198¥</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cell p-ops">
+                        <button onclick="removeItem('item2')">删除</button><br>
+                        <button onclick="removeItem('item2')">移入收藏</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
